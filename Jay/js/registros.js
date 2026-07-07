@@ -34,7 +34,6 @@ function seleccionarData() {
                 { data: 'name' },
                 { data: 'username' },
                 { data: 'email' },
-                { data: 'phone' },
                 { data: 'website' }
             ]
         },
@@ -69,7 +68,7 @@ function seleccionarData() {
                 { data: 'id' },
                 { data: 'userId' },
                 { data: 'title' },
-                { data: 'completed' }
+                { data: 'completed', render: function (data) { return data ? 'Finalizada' : 'Pendiente'; } }
             ]
         }
     };
@@ -86,11 +85,10 @@ function seleccionarData() {
         tablaOptions.language = window.lenguaje;
     }
 
-    $(config.selector).DataTable(tablaOptions);
-
     $('#divTablaUsuarios').hide();
     $('#divTablaPublicaciones').hide();
     $('#divTablaComentarios').hide();
     $('#divTablaTareas').hide();
     $(config.contenedor).show();
+    $(config.selector).DataTable(tablaOptions);
 };

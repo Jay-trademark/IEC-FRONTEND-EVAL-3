@@ -1,6 +1,3 @@
-<!-- index.htmlLa página principal de la webapp. Deberá implementar JQuery DataTables para mostrar los datos
-de los usuarios registrados. Estos usuarios serán obtenidos desde jsonplaceholder.com y mostrados en una DataTable. -->
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -53,61 +50,90 @@ de los usuarios registrados. Estos usuarios serán obtenidos desde jsonplacehold
             </div>
         </div>
 
-        <div class="row" id="divTablaUsuarios">
-            <table id="tablaUsuarios" class="display" style="background-color: rgb(56, 83, 100);">
-                <thead style="background-color: ;">
-                    <th>N°</th>
-                    <th>Nombre</th>
-                    <th>Usuario</th>
-                    <th>Email</th>
-                    <th>Teléfono</th>
-                    <th>Página Web</th>
+        <div class="row" id="divTablaUsuarios" style="display:none;">
+            <table id="tablaUsuarios" class="display" style="background-color: rgb(56, 83, 100); color: white;">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>NOMBRE</th>
+                        <th>Usuario</th>
+                        <th>Email</th>
+                        <th>Página Web</th>
+                    </tr>
                 </thead>
                 <tfoot>
-                    <th>N°</th>
-                    <th>Nombre</th>
-                    <th>Usuario</th>
-                    <th>Email</th>
-                    <th>Teléfono</th>
-                    <th>Página Web</th>
+                    <tr>
+                        <th>ID</th>
+                        <th>NOMBRE</th>
+                        <th>Usuario</th>
+                        <th>Email</th>
+                        <th>Página Web</th>
+                    </tr>
                 </tfoot>
             </table>
         </div>
 
-        <div class="row" id="divTablaPublicaciones">
-            <table id="tablaPublicaciones" class="display">
+        <div class="row" id="divTablaPublicaciones" style="display:none;">
+            <table id="tablaPublicaciones" class="display" style="background-color: rgb(56, 83, 100); color: white;">
                 <thead>
-                    <th>N°</th>
-                    <th>Usuario</th>
-                    <th>Título</th>
-                    <th>Contenido</th>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Título</th>
+                        <th>Contenido</th>
+                    </tr>
                 </thead>
                 <tfoot>
-                    <th>N°</th>
-                    <th>Usuario</th>
-                    <th>Título</th>
-                    <th>Contenido</th>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Título</th>
+                        <th>Contenido</th>
+                    </tr>
                 </tfoot>
             </table>
         </div>
 
-        <div class="row" id="divTablaComentarios">
-            <table id="tablaComentarios" class="display"></table>
-        </div>
-
-        <div class="row" id="divTablaTareas">
-            <table id="tablaTareas" class="display">
+        <div class="row" id="divTablaComentarios" style="display:none;">
+            <table id="tablaComentarios" class="display" style="background-color: rgb(56, 83, 100); color: white;">
                 <thead>
-                    <th>N°</th>
-                    <th>Usuario</th>
-                    <th>Título</th>
-                    <th>Estado</th>
+                    <tr>
+                        <th>ID</th>
+                        <th>Post ID</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Contenido</th>
+                    </tr>
                 </thead>
                 <tfoot>
-                    <th>N°</th>
-                    <th>Usuario</th>
-                    <th>Título</th>
-                    <th>Estado</th>
+                    <tr>
+                        <th>ID</th>
+                        <th>Post ID</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Contenido</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="row" id="divTablaTareas" style="display:none;">
+            <table id="tablaTareas" class="display" style="background-color: rgb(56, 83, 100); color: white;">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Titulo</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tfoot>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Titulo</th>
+                        <th>Estado</th>
+                    </tr>
                 </tfoot>
             </table>
         </div>

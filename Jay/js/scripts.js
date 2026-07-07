@@ -1,24 +1,3 @@
-// Deberá incluir validaciones para cada uno de los campos del formulario web.
-// Estas validaciones deberán ser realizadas mediante JavaScript y deberán asegurar
-// que los datos ingresados por el usuario cumplan con los criterios establecidos y 
-// además mostrar de forma clara los errores encontrados, por ejemplo asignando clases 
-// como "is-invalid" de bootstrap.
-
-// Botones.
-// !Cancelar.
-// Botón que deberá limpiar por completo el formulario y dejar todos los campos
-// en sus valores por defecto. Esta acción deberá ser realizada por una función codificada en 
-// *JavaScript.
-
-// Enviar. Deberá realizar las validaciones especificadas en el apartado anterior. 
-// Además deberá realizar el “envío” de los datos cuando sea completada la validación.
-// El envío será simulado mediante un mensaje de tipo 
-// !alert()
-// o mediante un modal indicando que el envío de datos ha sido correcto, pero sin contar con un
-// backend, realmente no se enviará ningún dato. Una vez simulado el envío de datos, el 
-// formulario deberá ser limpiado y dejar todos los campos en sus valores por defecto y volver
-// a la página principal (index.html). Esta acción deberá ser realizada por una función codificada en
-// *JavaScript.
 function validarNombre(valor) {
     const regex = /^[a-zA-ZÀ-ÿ\s]{1,40}$/;
     return regex.test(valor);
@@ -129,8 +108,4 @@ function limpiarFormulario() {
             input.classList.remove('is-invalid', 'is-valid');
         });
     }
-}
-
-function prueba() {
-    limpiarFormulario();
 }
