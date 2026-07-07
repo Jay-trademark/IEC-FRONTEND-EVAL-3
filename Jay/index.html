@@ -1,0 +1,118 @@
+<!-- index.htmlLa página principal de la webapp. Deberá implementar JQuery DataTables para mostrar los datos
+de los usuarios registrados. Estos usuarios serán obtenidos desde jsonplaceholder.com y mostrados en una DataTable. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizar Registros</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <script src="./js/scripts.js"></script>
+    <link href="https://cdn.datatables.net/v/dt/dt-2.3.8/datatables.min.css" rel="stylesheet"
+        integrity="sha384-1BvCnyKidMPIGQGjvMn+w+90hHBhYJtF+R7os4NX2Abe7tSxWQadHRTSH5qb559A" crossorigin="anonymous">
+    <script src="./js/jQuery v4.0.0.js"></script>
+        <script src="./js/registros.js"></script>
+    <script src="https://cdn.datatables.net/v/dt/dt-2.3.8/datatables.min.js"
+        integrity="sha384-kjkli48Tmhwhaghq0IIRm8gFmMdnihfu1ywAOyyGWYMsoZZi/6AX2fWzpsqahoFw"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="navbarColor02">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./index.html">Registros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./formulario.html">Formulario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-4">
+                <select name="datos" id="selectDatos" class="form-select" onchange="seleccionarData()">
+                    <option value="1" selected>Usuarios</option>
+                    <option value="2" selected>Publicaciones</option>
+                    <option value="3" selected>Comentarios</option>
+                    <option value="4" selected>Tareas</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row" id="divTablaUsuarios">
+            <table id="tablaUsuarios" class="display" style="background-color: rgb(56, 83, 100);">
+                <thead style="background-color: ;">
+                    <th>N°</th>
+                    <th>Nombre</th>
+                    <th>Usuario</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Página Web</th>
+                </thead>
+                <tfoot>
+                    <th>N°</th>
+                    <th>Nombre</th>
+                    <th>Usuario</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Página Web</th>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="row" id="divTablaPublicaciones">
+            <table id="tablaPublicaciones" class="display">
+                <thead>
+                    <th>N°</th>
+                    <th>Usuario</th>
+                    <th>Título</th>
+                    <th>Contenido</th>
+                </thead>
+                <tfoot>
+                    <th>N°</th>
+                    <th>Usuario</th>
+                    <th>Título</th>
+                    <th>Contenido</th>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="row" id="divTablaComentarios">
+            <table id="tablaComentarios" class="display"></table>
+        </div>
+
+        <div class="row" id="divTablaTareas">
+            <table id="tablaTareas" class="display">
+                <thead>
+                    <th>N°</th>
+                    <th>Usuario</th>
+                    <th>Título</th>
+                    <th>Estado</th>
+                </thead>
+                <tfoot>
+                    <th>N°</th>
+                    <th>Usuario</th>
+                    <th>Título</th>
+                    <th>Estado</th>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+</body>
+
+</html>
